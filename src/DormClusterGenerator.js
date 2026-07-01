@@ -10,7 +10,7 @@ export class DormClusterGenerator {
   }
 
   // heightSampler: (x,z)=>y
-  generate({ origin = new THREE.Vector3(230, 0, 160), heightSampler = null } = {}) {
+  generate({ origin = new THREE.Vector3(-160, 0, 80), heightSampler = null } = {}) {
     const g = new THREE.Group()
     g.name = 'DormCluster'
     g.position.copy(origin)

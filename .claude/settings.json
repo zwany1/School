@@ -72,7 +72,9 @@
       "Bash(browser-act --session vr3 screenshot \"d:/project/school/vr-detail3.png\")",
       "Bash(browser-act --session vr4 browser open 102989303756174133 \"https://www.720yun.com/vr/ae7jzzkvru1\")",
       "Bash(browser-act --session vr4 wait stable --timeout 15000)",
-      "Bash(browser-act --session vr4 screenshot \"d:/project/school/vr-road1.png\")"
+      "Bash(browser-act --session vr4 screenshot \"d:/project/school/vr-road1.png\")",
+      "Bash(git push *)",
+      "Bash(taskkill //PID 20960 //F)"
     ]
   }
 }
